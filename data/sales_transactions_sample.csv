@@ -1,0 +1,7 @@
+transaction_id,customer_id,product_name,category,transaction_date,quantity,price,revenue,status
+f1a7b45a-1b12-4c2d-9b5f-a3d5f9d1c1a1,1024,Laptop,Electronics,2023-01-15,1,1150.50,1150.50,Completed
+b2c8d56b-2c23-4d3e-0c6g-b4e6g0e2d2b2,2048,T-Shirt,Clothing,2023-01-16,3,19.99,59.97,Completed
+c3d9e67c-3d34-5e4f-1d7h-c5f7h1f3e3c3,1024,Laptop,Electronics,2023-01-15,1,1150.50,1150.50,Completed
+d4e0f78d-4e45-6f5g-2e8i-d6g8i2g4f4d4,3192,Coffee Maker,Home & Kitchen,2023-02-01,1,55.00,,Completed
+e5f1a89e-5f56-7g6h-3f9j-e7h9j3h5g5e5,4011,Yoga Mat,Sports,2023-02-10,2,24.50,49.00,Returned
+f6g2b90f-6g67-8h7i-4g0k-f8i0k4i6h6f6,1024,Monitor,Electronics,2023-03-05,2,295.00,590.00,Completed
